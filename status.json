@@ -1,6 +1,6 @@
 {
  "status": "请用支付宝扫码或点按钮登录",
- "url": "https://qr.alipay.com/_d?_b=PAI_LOGIN_DY&securityId=web%257Cauthcenter_qrcode_login%257C5020eb0a-5098-4aa3-9561-344e30729269RZ42",
- "app": "alipays://platformapi/startapp?saId=10000007&clientVersion=3.7.0.0718&qrcode=https%3A%2F%2Fqr.alipay.com%2F_d%3F_b%3DPAI_LOGIN_DY%26securityId%3Dweb%25257Cauthcenter_qrcode_login%25257C5020eb0a-5098-4aa3-9561-344e30729269RZ42",
- "ts": 1796106141
+ "url": "https://qr.alipay.com/_d?_b=PAI_LOGIN_DY&securityId=web%257Cauthcenter_qrcode_login%257Ce3cbbf78-daf7-4dc8-a25e-a18930193cb6RZ43",
+ "app": "alipays://platformapi/startapp?saId=10000007&clientVersion=3.7.0.0718&qrcode=https%3A%2F%2Fqr.alipay.com%2F_d%3F_b%3DPAI_LOGIN_DY%26securityId%3Dweb%25257Cauthcenter_qrcode_login%25257Ce3cbbf78-daf7-4dc8-a25e-a18930193cb6RZ43",
+ "ts": 1796106189
 }
