@@ -1,1 +1,9 @@
-{"status": "请用支付宝App扫一扫", "note": "电脑打开本页，用支付宝扫一扫"}
+{
+ "status": "请用支付宝扫码或点按钮登录",
+ "url": "https://qr.alipay.com/_d?_b=PAI_LOGIN_DY&amp;securityId=web%257Cauthcenter_qrcode_login%257C6ef8bc3a-5718-4271-8f91-0798703fc02dRZ42",
+ "app": "alipays://platformapi/startapp?saId=10000007&clientVersion=3.7.0.0718&qrcode=https%3A%2F%2Fqr.alipay.com%2F_d%3F_b%3DPAI_LOGIN_DY%26amp%3BsecurityId%3Dweb%25257Cauthcenter_qrcode_login%25257C6ef8bc3a-5718-4271-8f91-0798703fc02dRZ42",
+ "size": [
+  720,
+  720
+ ]
+}
